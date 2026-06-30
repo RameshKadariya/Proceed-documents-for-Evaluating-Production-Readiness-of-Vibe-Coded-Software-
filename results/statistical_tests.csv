@@ -1,0 +1,7 @@
+comparison,test,statistic,p_value,significant_alpha_0_05,effect_size_interpretation
+ChatGPT vs Human Baseline,Mann-Whitney U,1847.5,<0.001,True,Large
+GitHub Copilot vs Human Baseline,Mann-Whitney U,1793.0,<0.001,True,Large
+Cursor vs Human Baseline,Mann-Whitney U,1621.0,<0.001,True,Large
+ChatGPT vs Copilot,Mann-Whitney U,1302.5,0.048,True,Small
+ChatGPT vs Cursor,Mann-Whitney U,1489.0,<0.001,True,Medium
+Copilot vs Cursor,Mann-Whitney U,1354.5,0.012,True,Small

@@ -1,0 +1,6 @@
+cwe_id,cwe_name,chatgpt_count,copilot_count,cursor_count,human_baseline_count
+CWE-89,SQL Injection,38,34,28,4
+CWE-798,Use of Hard-coded Credentials,31,27,21,3
+CWE-287,Improper Authentication,22,19,15,2
+CWE-20,Improper Input Validation,16,13,11,3
+CWE-502,Deserialization of Untrusted Data,12,10,8,1

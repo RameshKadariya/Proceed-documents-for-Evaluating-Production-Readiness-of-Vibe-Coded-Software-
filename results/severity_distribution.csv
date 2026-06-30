@@ -1,0 +1,4 @@
+group,critical_high_pct,medium_pct,low_pct
+ChatGPT (GPT-4o),38,35,27
+GitHub Copilot,36,37,27
+Cursor (Claude),29,39,32
